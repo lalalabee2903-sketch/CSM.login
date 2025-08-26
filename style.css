@@ -1,0 +1,142 @@
+/* ====== หน้า Login ====== */
+body {
+  font-family: "Arial", sans-serif;
+  background: #f4f6fb;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login-card {
+  background: #ffffff;
+  padding: 30px 20px;
+  border-radius: 25px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+}
+
+.logo {
+  width: 100px;
+  margin-bottom: 15px;
+}
+
+.title-th {
+  font-size: 18px;
+  margin: 0;
+}
+
+.title-en {
+  font-size: 14px;
+  margin: 5px 0 20px;
+  color: #555;
+}
+
+.subtitle {
+  font-size: 16px;
+  color: #0d47a1;
+  margin: 15px 0;
+}
+
+.input-box {
+  width: 93%;
+  padding: 8px;
+  border: 2px solid #880e0e;
+  border-radius: 8px;
+  font-size: 14px;
+  margin: 10px 0;
+  outline: none;
+}
+
+.btn {
+  background: linear-gradient(135deg, #0d47a1, #1976d2);
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 25px;
+  margin-top: 20px;
+  width: 100%;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background: #0b3c91;
+}
+
+.note {
+  margin-top: 20px;
+  font-size: 13px;
+  color: #880e0e;
+}
+
+/* ====== หน้า Dashboard ====== */
+header {
+  text-align: center;
+  padding: 15px;
+  border-bottom: 1px solid #ccc;
+}
+
+header .logo {
+  width: 80px;
+  margin-bottom: 10px;
+}
+
+header h2 {
+  margin: 5px 0;
+  font-size: 16px;
+}
+
+header h3 {
+  margin: 0;
+  font-size: 14px;
+  color: #333;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 30px;
+  gap: 20px;
+}
+
+.status-card {
+  width: 80%;
+  max-width: 300px;
+  padding: 40px 0;
+  border-radius: 20px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #000;
+  text-align: center;
+}
+
+.yellow {
+  background: #ffeb3b;
+}
+
+.green {
+  background: #4caf50;
+  color: white;
+}
+
+.red {
+  background: #f44336;
+  color: white;
+}
+
+/* เอฟเฟกต์ */
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0);}
+  50% { transform: translateY(-5px);}
+}
